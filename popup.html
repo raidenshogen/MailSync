@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body { width: 300px; padding: 16px; font-family: sans-serif; background: #fdfdfd; }
+      .field { margin-bottom: 12px; }
+      label { display: block; font-size: 12px; color: #666; margin-bottom: 4px; }
+      select, input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+      button { width: 100%; padding: 10px; cursor: pointer; border: none; border-radius: 4px; font-weight: bold; margin-top: 5px; }
+      #start { background: #000; color: #fff; }
+      #stop { background: #eee; color: #333; }
+      .status { font-size: 11px; text-align: center; margin-top: 10px; color: #888; }
+    </style>
+  </head>
+  <body>
+    <h3>E-Book Capture</h3>
+    <div class="field"><label>Mode</label><select id="mode"><option value="scroll">Scroll</option><option value="click">Click</option></select></div>
+    <div class="field"><label>Direction</label><select id="direction"><option value="vertical">Vertical</option><option value="ltr">LTR</option><option value="rtl">RTL</option></select></div>
+    <div class="field"><label>Button Selector</label><input type="text" id="selector" placeholder=".next"></div>
+    <div class="field"><label>Interval (ms)</label><input type="number" id="interval" value="2000"></div>
+    <div class="field"><label>Max Pages</label><input type="number" id="maxPages" value="100"></div>
+    <button id="start">Start Session</button>
+    <button id="stop">Stop / Reset</button>
+    <div id="status" class="status">Ready</div>
+    <script src="popup.js"></script>
+  </body>
+</html>
